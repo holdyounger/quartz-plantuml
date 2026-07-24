@@ -1,0 +1,77 @@
+{
+  "name": "@holdyounger/quartz-plantuml",
+  "version": "0.1.0",
+  "description": "PlantUML diagram rendering plugin for Quartz v5",
+  "type": "module",
+  "license": "MIT",
+  "author": "holdyounger",
+  "homepage": "https://github.com/holdyounger/quartz-plantuml",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/holdyounger/quartz-plantuml.git"
+  },
+  "keywords": [
+    "quartz",
+    "quartz-plugin",
+    "plantuml",
+    "diagram"
+  ],
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "typecheck": "tsc --noEmit",
+    "check": "npm run typecheck"
+  },
+  "dependencies": {
+    "plantuml-encoder": "^1.4.0"
+  },
+  "devDependencies": {
+    "@types/mdast": "^4.0.4",
+    "@types/node": "^24.10.0",
+    "@types/plantuml-encoder": "^1.4.0",
+    "tsup": "^8.5.0",
+    "typescript": "^5.9.3",
+    "unist-util-visit": "^5.1.0"
+  },
+  "engines": {
+    "node": ">=22",
+    "npm": ">=10.9.2"
+  },
+  "quartz": {
+    "name": "plantuml",
+    "displayName": "PlantUML Diagrams",
+    "category": "transformer",
+    "version": "0.1.0",
+    "quartzVersion": ">=5.0.0",
+    "dependencies": [],
+    "defaultOrder": 36,
+    "defaultEnabled": true,
+    "defaultOptions": {
+      "server": "https://www.plantuml.com/plantuml",
+      "format": "svg"
+    },
+    "optionSchema": {
+      "server": {
+        "type": "string"
+      },
+      "format": {
+        "type": "string"
+      }
+    }
+  }
+}
