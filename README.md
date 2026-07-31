@@ -14,7 +14,7 @@ Add to your `quartz.config.yaml`:
 
 ```yaml
 plugins:
-  - source: github:holdyounger/quartz-plantuml
+  - source: github:quartz-plugins/quartz-plantuml
     enabled: true
     options:
       server: https://www.plantuml.com/plantuml

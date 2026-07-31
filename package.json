@@ -1,14 +1,14 @@
 {
-  "name": "@holdyounger/quartz-plantuml",
+  "name": "@quartz-plugins/quartz-plantuml",
   "version": "0.1.0",
   "description": "PlantUML diagram rendering plugin for Quartz v5",
   "type": "module",
   "license": "MIT",
-  "author": "holdyounger",
-  "homepage": "https://github.com/holdyounger/quartz-plantuml",
+  "author": "quartz-plugins",
+  "homepage": "https://github.com/quartz-plugins/quartz-plantuml",
   "repository": {
     "type": "git",
-    "url": "https://github.com/holdyounger/quartz-plantuml.git"
+    "url": "https://github.com/quartz-plugins/quartz-plantuml.git"
   },
   "keywords": [
     "quartz",
